@@ -1,6 +1,4 @@
-# My DSA Practice – GitHub Workflow
-
-This repository contains my C++ solutions to Data Structures and Algorithms problems, primarily from LeetCode.
+# GitHub Workflow
 
 ## How to Upload a New Solution to GitHub
 
@@ -12,7 +10,7 @@ Follow these steps every time you solve a new problem.
 3. Copy your accepted C++ code.
 
 ### Step 2: Create a C++ File
-1. Open the `DSA-Practice` folder in VS Code.
+1. Open the `CodeVault` folder in VS Code.
 2. Right-click the folder in the Explorer panel.
 3. Select **New File**.
 4. Give the file a meaningful name.
@@ -30,7 +28,7 @@ Press:
 
 `Ctrl + ``
 
-Make sure the terminal is inside the `DSA-Practice` directory.
+Make sure the terminal is inside the `CodeVault` directory.
 
 ### Step 4: Upload to GitHub
 
@@ -43,12 +41,11 @@ git add .
 
 **Command 2 – Commit your changes**
 ```bash
-git commit -m "Add [Problem Name] solution"
+git commit -m "JavaScript"
 ```
 
-Example:
 ```bash
-git commit -m "Add solution"
+git commit -m "DSA"
 ```
 
 **Command 3 – Push to GitHub**
@@ -59,9 +56,9 @@ git push
 ### Step 5: Verify the Upload
 1. Open your GitHub repository.
 2. Refresh the page.
-3. Check whether your new `.cpp` file is visible.
+3. Check whether your new file is visible.
 
-Repository: https://github.com/mohammadtalhanoor/DSA-Practice
+Repository: https://github.com/mohammadtalhanoor/CodeVault
 
 ---
 
