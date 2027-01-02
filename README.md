@@ -48,7 +48,7 @@ git commit -m "Add [Problem Name] solution"
 
 Example:
 ```bash
-git commit -m "Add Best Time to Buy and Sell Stock solution"
+git commit -m "Add solution"
 ```
 
 **Command 3 – Push to GitHub**
